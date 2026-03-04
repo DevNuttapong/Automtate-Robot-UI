@@ -1,0 +1,29 @@
+{
+  "USERS": {
+    "standard_user":
+    {
+      "testcaseName": "User Can Login Successfully",
+      "status": "success",
+      "username": "standard_user",
+      "password": "secret_sauce",
+      "expected_count": "5"
+    },
+    "locked_out_user":
+    {
+      "testcaseName": "User Can Login Failed",
+      "status": "failed",
+      "username": "locked_out_user",
+      "password": "secret_sauce",
+      "expected_error": "Epic sadface: Sorry, this user has been locked out."
+    }
+  },
+  "PRODUCT": {
+    "name": [
+      "sauce-labs-backpack",
+      "sauce-labs-bike-light",
+      "sauce-labs-bolt-t-shirt",
+      "sauce-labs-fleece-jacket",
+      "sauce-labs-onesie"
+    ]
+  }
+}

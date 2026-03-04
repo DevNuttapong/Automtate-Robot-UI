@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.1 (Python 3.14.3 on win32)" generated="2026-03-04T15:46:54.282021" rpa="false" schemaversion="5">
+<suite id="s1" name="Tests" source="C:\Users\Nuttapong.Pa\Documents\Terra\robotframework\tests">
+<suite id="s1-s1" name="Test Shopping" source="C:\Users\Nuttapong.Pa\Documents\Terra\robotframework\tests\test_shopping.robot">
+<test id="s1-s1-t1" name="User Can Login Successfully" line="11">
+<kw name="Open Shopping Website" owner="common" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-04T15:46:54.673187" level="INFO">{"browser": "chromium", "headless": false, "args": ["--start-maximized"], "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\Nuttapong.Pa\\Documents\\Terra\\robotframework\\results\\browser\\traces\\temp\\a94d0136-a038-4095-a2c7-79f33136f582"}</msg>
+<msg time="2026-03-04T15:46:54.720676" level="INFO">Starting Browser process C:\Users\Nuttapong.Pa\AppData\Local\Python\pythoncore-3.14-64\Lib\site-packages\Browser\wrapper\index.js using at 127.0.0.1:63620</msg>
+<msg time="2026-03-04T15:46:56.461928" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"args":["--start-maximized"],"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\Nuttapong.Pa\\Documents\\Terra\\robotframework\\results\\browser\\traces\\temp\\a94d0136-a038-4095-a2c7-79f33136f582"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=false</arg>
+<arg>args=["--start-maximized"]</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-04T15:46:54.672290" elapsed="1.790844"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-04T15:46:56.469546" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": null
+}</msg>
+<msg time="2026-03-04T15:46:56.500541" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-04T15:46:56.501245" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': None}</msg>
+<arg>viewport=${None}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-04T15:46:56.463712" elapsed="0.038149"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-04T15:46:58.152349" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-04T15:46:56.502482" elapsed="1.651014"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:46:54.671085" elapsed="3.482825"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n---&gt; กำลังทดสอบเคส: ${USERS.standard_user.testcaseName}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.154638" elapsed="0.001907"/>
+</kw>
+<kw name="Login To System" owner="login_flow">
+<kw name="Fill User Form" owner="login_page">
+<kw name="Type Text" owner="Browser">
+<msg time="2026-03-04T15:46:58.164276" level="INFO">Types the text 'standard_user' in the given field.</msg>
+<arg>${USERNAME_INPUT}</arg>
+<arg>${username}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.160506" elapsed="0.187486"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2026-03-04T15:46:58.159587" elapsed="0.188919"/>
+</kw>
+<kw name="Fill Password Form" owner="login_page">
+<kw name="Type Text" owner="Browser">
+<msg time="2026-03-04T15:46:58.351712" level="INFO">Types the text 'secret_sauce' in the given field.</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.350268" elapsed="0.152990"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2026-03-04T15:46:58.349052" elapsed="0.154727"/>
+</kw>
+<kw name="Submit Login Form" owner="login_page">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-04T15:46:58.507149" level="INFO">Clicks the element 'id=login-button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.505548" elapsed="0.153176"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:46:58.504441" elapsed="0.154724"/>
+</kw>
+<arg>${USERS.standard_user.username}</arg>
+<arg>${USERS.standard_user.password}</arg>
+<status status="PASS" start="2026-03-04T15:46:58.157304" elapsed="0.502107"/>
+</kw>
+<if>
+<branch type="IF" condition="&quot;${USERS.standard_user.status}&quot; == &quot;success&quot;">
+<kw name="Verify Inventory Page Is Loaded" owner="login_page">
+<kw name="Get Url" owner="Browser">
+<arg>==</arg>
+<arg>${BASE_URL}inventory.html</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns the current URL.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.661900" elapsed="0.004785"/>
+</kw>
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-04T15:46:58.741050" level="INFO">Text: 'Products'</msg>
+<arg>${INVENTORY_PAGE_TITLE}</arg>
+<arg>==</arg>
+<arg>Products</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.667094" elapsed="0.074859"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:46:58.661258" elapsed="0.081123"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Click add to cart button" owner="inventory_page">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-04T15:46:58.750540" level="INFO">Clicks the element 'id=add-to-cart-sauce-labs-backpack'.</msg>
+<arg>selector=${btn_add_cart}${productName}</arg>
+<arg>button=left</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.747684" elapsed="0.089670"/>
+</kw>
+<arg>${item}</arg>
+<status status="PASS" start="2026-03-04T15:46:58.746061" elapsed="0.092174"/>
+</kw>
+<var name="${item}">sauce-labs-backpack</var>
+<status status="PASS" start="2026-03-04T15:46:58.744866" elapsed="0.093828"/>
+</iter>
+<iter>
+<kw name="Click add to cart button" owner="inventory_page">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-04T15:46:58.846377" level="INFO">Clicks the element 'id=add-to-cart-sauce-labs-bike-light'.</msg>
+<arg>selector=${btn_add_cart}${productName}</arg>
+<arg>button=left</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.842919" elapsed="0.078318"/>
+</kw>
+<arg>${item}</arg>
+<status status="PASS" start="2026-03-04T15:46:58.840835" elapsed="0.080895"/>
+</kw>
+<var name="${item}">sauce-labs-bike-light</var>
+<status status="PASS" start="2026-03-04T15:46:58.839456" elapsed="0.082534"/>
+</iter>
+<iter>
+<kw name="Click add to cart button" owner="inventory_page">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-04T15:46:58.926491" level="INFO">Clicks the element 'id=add-to-cart-sauce-labs-bolt-t-shirt'.</msg>
+<arg>selector=${btn_add_cart}${productName}</arg>
+<arg>button=left</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.924646" elapsed="0.063717"/>
+</kw>
+<arg>${item}</arg>
+<status status="PASS" start="2026-03-04T15:46:58.923381" elapsed="0.065879"/>
+</kw>
+<var name="${item}">sauce-labs-bolt-t-shirt</var>
+<status status="PASS" start="2026-03-04T15:46:58.922640" elapsed="0.067148"/>
+</iter>
+<iter>
+<kw name="Click add to cart button" owner="inventory_page">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-04T15:46:58.995133" level="INFO">Clicks the element 'id=add-to-cart-sauce-labs-fleece-jacket'.</msg>
+<arg>selector=${btn_add_cart}${productName}</arg>
+<arg>button=left</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:58.993084" elapsed="0.083964"/>
+</kw>
+<arg>${item}</arg>
+<status status="PASS" start="2026-03-04T15:46:58.991572" elapsed="0.086058"/>
+</kw>
+<var name="${item}">sauce-labs-fleece-jacket</var>
+<status status="PASS" start="2026-03-04T15:46:58.990425" elapsed="0.087540"/>
+</iter>
+<iter>
+<kw name="Click add to cart button" owner="inventory_page">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-04T15:46:59.087152" level="INFO">Clicks the element 'id=add-to-cart-sauce-labs-onesie'.</msg>
+<arg>selector=${btn_add_cart}${productName}</arg>
+<arg>button=left</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:59.083583" elapsed="0.063676"/>
+</kw>
+<arg>${item}</arg>
+<status status="PASS" start="2026-03-04T15:46:59.079692" elapsed="0.068145"/>
+</kw>
+<var name="${item}">sauce-labs-onesie</var>
+<status status="PASS" start="2026-03-04T15:46:59.078549" elapsed="0.069625"/>
+</iter>
+<var>${item}</var>
+<value>@{PRODUCT.name}</value>
+<status status="PASS" start="2026-03-04T15:46:58.742729" elapsed="0.405705"/>
+</for>
+<kw name="Verify Cart Item Count" owner="inventory_page">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-04T15:46:59.208022" level="INFO">Text: '5'</msg>
+<arg>${CART_BADGE}</arg>
+<arg>==</arg>
+<arg>${expectedCount}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:46:59.151615" elapsed="0.057153"/>
+</kw>
+<arg>${USERS.standard_user.expected_count}</arg>
+<status status="PASS" start="2026-03-04T15:46:59.149064" elapsed="0.060367"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:46:58.659987" elapsed="0.549778"/>
+</branch>
+<branch type="ELSE IF" condition="&quot;${USERS.standard_user.status}&quot; == &quot;failed&quot;">
+<kw name="Verify Login Error Message" owner="login_page">
+<arg>${USERS.standard_user.expected_error}</arg>
+<status status="NOT RUN" start="2026-03-04T15:46:59.211420" elapsed="0.000622"/>
+</kw>
+<status status="NOT RUN" start="2026-03-04T15:46:59.210040" elapsed="0.002331"/>
+</branch>
+<status status="PASS" start="2026-03-04T15:46:58.659899" elapsed="0.553464"/>
+</if>
+<kw name="Close Shopping Website" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-03-04T15:46:59.942704" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-04T15:46:59.216671" elapsed="0.726789"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:46:59.214870" elapsed="0.728976"/>
+</kw>
+<doc>ทดสอบว่าผู้ใช้สามารถล็อกอินได้</doc>
+<tag>login</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2026-03-04T15:46:54.666109" elapsed="5.278322"/>
+</test>
+<test id="s1-s1-t2" name="User Can Login Failed" line="33">
+<kw name="Open Shopping Website" owner="common" type="SETUP">
+<kw name="New Browser" owner="Browser">
+<msg time="2026-03-04T15:47:00.004349" level="INFO">{"browser": "chromium", "headless": false, "args": ["--start-maximized"], "chromiumSandbox": false, "devtools": false, "handleSIGHUP": true, "handleSIGINT": true, "handleSIGTERM": true, "slowMo": 0.0, "timeout": 30000.0, "tracesDir": "C:\\Users\\Nuttapong.Pa\\Documents\\Terra\\robotframework\\results\\browser\\traces\\temp\\9a83981b-b2d3-4ec9-bc80-c8ec8ccf3265"}</msg>
+<msg time="2026-03-04T15:47:00.837685" level="INFO">Successfully created browser with options: {"browser":"chromium","headless":false,"args":["--start-maximized"],"chromiumSandbox":false,"devtools":false,"handleSIGHUP":true,"handleSIGINT":true,"handleSIGTERM":true,"slowMo":0,"timeout":30000,"tracesDir":"C:\\Users\\Nuttapong.Pa\\Documents\\Terra\\robotframework\\results\\browser\\traces\\temp\\9a83981b-b2d3-4ec9-bc80-c8ec8ccf3265"}</msg>
+<arg>${BROWSER}</arg>
+<arg>headless=false</arg>
+<arg>args=["--start-maximized"]</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new playwright Browser with specified options.</doc>
+<status status="PASS" start="2026-03-04T15:47:00.002348" elapsed="0.836219"/>
+</kw>
+<kw name="New Context" owner="Browser">
+<msg time="2026-03-04T15:47:00.841974" level="INFO">{
+  "acceptDownloads": true,
+  "bypassCSP": false,
+  "forcedColors": "none",
+  "ignoreHTTPSErrors": false,
+  "javaScriptEnabled": true,
+  "offline": false,
+  "reducedMotion": "no-preference",
+  "serviceWorkers": "allow",
+  "viewport": null
+}</msg>
+<msg time="2026-03-04T15:47:00.860412" level="INFO">Successfully created context. </msg>
+<msg time="2026-03-04T15:47:00.861071" level="INFO">{'acceptDownloads': True, 'bypassCSP': False, 'forcedColors': 'none', 'ignoreHTTPSErrors': False, 'javaScriptEnabled': True, 'offline': False, 'reducedMotion': 'no-preference', 'serviceWorkers': 'allow', 'viewport': None}</msg>
+<arg>viewport=${None}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Create a new BrowserContext with specified options.</doc>
+<status status="PASS" start="2026-03-04T15:47:00.839073" elapsed="0.022429"/>
+</kw>
+<kw name="New Page" owner="Browser">
+<msg time="2026-03-04T15:47:02.352768" level="INFO">Successfully initialized new page object and opened url: https://www.saucedemo.com/</msg>
+<arg>${BASE_URL}</arg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Open a new Page.</doc>
+<status status="PASS" start="2026-03-04T15:47:00.862021" elapsed="1.492089"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:47:00.001286" elapsed="2.353318"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>\n---&gt; กำลังทดสอบเคส: ${USERS.locked_out_user.testcaseName}</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-03-04T15:47:02.355547" elapsed="0.003885"/>
+</kw>
+<kw name="Login To System" owner="login_flow">
+<kw name="Fill User Form" owner="login_page">
+<kw name="Type Text" owner="Browser">
+<msg time="2026-03-04T15:47:02.370597" level="INFO">Types the text 'locked_out_user' in the given field.</msg>
+<arg>${USERNAME_INPUT}</arg>
+<arg>${username}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:47:02.368901" elapsed="0.324474"/>
+</kw>
+<arg>${username}</arg>
+<status status="PASS" start="2026-03-04T15:47:02.367334" elapsed="0.326512"/>
+</kw>
+<kw name="Fill Password Form" owner="login_page">
+<kw name="Type Text" owner="Browser">
+<msg time="2026-03-04T15:47:02.705414" level="INFO">Types the text 'secret_sauce' in the given field.</msg>
+<arg>${PASSWORD_INPUT}</arg>
+<arg>${password}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Types the given ``txt`` into the text field found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:47:02.695480" elapsed="0.218650"/>
+</kw>
+<arg>${password}</arg>
+<status status="PASS" start="2026-03-04T15:47:02.694368" elapsed="0.220301"/>
+</kw>
+<kw name="Submit Login Form" owner="login_page">
+<kw name="Click" owner="Browser">
+<msg time="2026-03-04T15:47:02.918133" level="INFO">Clicks the element 'id=login-button'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<tag>PageContent</tag>
+<tag>Setter</tag>
+<doc>Simulates mouse click on the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:47:02.916771" elapsed="0.137076"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:47:02.915593" elapsed="0.138724"/>
+</kw>
+<arg>${USERS.locked_out_user.username}</arg>
+<arg>${USERS.locked_out_user.password}</arg>
+<status status="PASS" start="2026-03-04T15:47:02.360652" elapsed="0.693948"/>
+</kw>
+<if>
+<branch type="IF" condition="&quot;${USERS.locked_out_user.status}&quot; == &quot;success&quot;">
+<kw name="Verify Inventory Page Is Loaded" owner="login_page">
+<status status="NOT RUN" start="2026-03-04T15:47:03.057021" elapsed="0.000431"/>
+</kw>
+<for flavor="IN">
+<iter>
+<kw name="Click add to cart button" owner="inventory_page">
+<arg>${item}</arg>
+<status status="NOT RUN" start="2026-03-04T15:47:03.058649" elapsed="0.000412"/>
+</kw>
+<var name="${item}"/>
+<status status="NOT RUN" start="2026-03-04T15:47:03.058148" elapsed="0.001176"/>
+</iter>
+<var>${item}</var>
+<value>@{PRODUCT.name}</value>
+<status status="NOT RUN" start="2026-03-04T15:47:03.057749" elapsed="0.001742"/>
+</for>
+<kw name="Verify Cart Item Count" owner="inventory_page">
+<arg>${USERS.locked_out_user.expected_count}</arg>
+<status status="NOT RUN" start="2026-03-04T15:47:03.059883" elapsed="0.000300"/>
+</kw>
+<status status="NOT RUN" start="2026-03-04T15:47:03.055460" elapsed="0.004905"/>
+</branch>
+<branch type="ELSE IF" condition="&quot;${USERS.locked_out_user.status}&quot; == &quot;failed&quot;">
+<kw name="Verify Login Error Message" owner="login_page">
+<kw name="Get Text" owner="Browser">
+<msg time="2026-03-04T15:47:03.427825" level="INFO">Text: 'Epic sadface: Sorry, this user has been locked out.'</msg>
+<arg>${ERROR_MESSAGE}</arg>
+<arg>==</arg>
+<arg>${expected_error}</arg>
+<tag>Assertion</tag>
+<tag>Getter</tag>
+<tag>PageContent</tag>
+<doc>Returns text attribute of the element found by ``selector``.</doc>
+<status status="PASS" start="2026-03-04T15:47:03.065610" elapsed="0.363151"/>
+</kw>
+<arg>${USERS.locked_out_user.expected_error}</arg>
+<status status="PASS" start="2026-03-04T15:47:03.061737" elapsed="0.368302"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:47:03.060497" elapsed="0.370004"/>
+</branch>
+<status status="PASS" start="2026-03-04T15:47:03.055357" elapsed="0.375978"/>
+</if>
+<kw name="Close Shopping Website" owner="common" type="TEARDOWN">
+<kw name="Close Browser" owner="Browser">
+<msg time="2026-03-04T15:47:04.657385" level="INFO">Closed browser</msg>
+<tag>BrowserControl</tag>
+<tag>Setter</tag>
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-03-04T15:47:03.492370" elapsed="1.166506"/>
+</kw>
+<status status="PASS" start="2026-03-04T15:47:03.456620" elapsed="1.202846"/>
+</kw>
+<doc>ทดสอบว่าผู้ใช้สามารถล็อกอินได้</doc>
+<tag>login</tag>
+<tag>smoke</tag>
+<status status="PASS" start="2026-03-04T15:46:59.977357" elapsed="4.682916"/>
+</test>
+<status status="PASS" start="2026-03-04T15:46:54.325065" elapsed="10.361525"/>
+</suite>
+<status status="PASS" start="2026-03-04T15:46:54.289005" elapsed="10.430132"/>
+</suite>
+<statistics>
+<total>
+<stat pass="2" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="2" fail="0" skip="0">login</stat>
+<stat pass="2" fail="0" skip="0">smoke</stat>
+</tag>
+<suite>
+<stat name="Tests" id="s1" pass="2" fail="0" skip="0">Tests</stat>
+<stat name="Test Shopping" id="s1-s1" pass="2" fail="0" skip="0">Tests.Test Shopping</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
